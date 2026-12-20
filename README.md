@@ -1,4 +1,7 @@
-# Unbloarchy
+# Important
+This project is currently unmantained because it was too hard to keep merging it with upstream omarchy.
+
+## Unbloarchy
 
 Unbloarchy is a beautiful, fun & agentic Linux distribution based on Arch Linux.
 
